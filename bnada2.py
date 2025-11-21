@@ -94,7 +94,7 @@ def conectar_mqtt():
     client.subscribe(TOPIC_RESULTADO)
     return client
 
-# ======== PROGRAMA PRINCIPAL ========
+
 
 conectar_wifi()
 mqtt_client = conectar_mqtt()
@@ -115,3 +115,4 @@ try:
 except KeyboardInterrupt:
     mover_banda("OFF")
     print("Programa detenido")
+
